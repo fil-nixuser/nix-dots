@@ -1,22 +1,26 @@
-{ config, pkgs, inputs, ... }:
-
 {
+  config,
+  pkgs,
+  inputs,
+  ...
+}: {
   #steam
   programs.steam = {
     enable = true;
+    package = pkgs.steamWithMillennium;
     extraCompatPackages = with pkgs; [
       proton-ge-bin
       steamtinkerlaunch
     ];
   };
-  
-  #niri 
+
+  #niri
   programs.niri.enable = true;
-  
-  #shell 
+
+  #shell
   programs.zsh.enable = true;
-  
-  #security & networking 
+
+  #security & networking
   programs.mtr.enable = true;
   programs.gnupg.agent = {
     enable = true;
