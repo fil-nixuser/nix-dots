@@ -24,7 +24,7 @@
 
   #editor
   programs.helix = {
-    enable = true;
+    enable = false;
     languages = {
       language-server.uwu_colors = {
         command = "${pkgs.uwu-colors}/bin/uwu_colors";

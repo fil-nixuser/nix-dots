@@ -36,7 +36,7 @@
 
   #pkgs
   environment.systemPackages = with pkgs; [
-    helix
+    vim
     ghostty
     git
     fzf

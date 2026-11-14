@@ -24,6 +24,7 @@
     ./modules/services.nix
     ./modules/noctalia.nix
     ./modules/zen.nix
+    ./modules/nvf.nix
   ];
 
   #packages
@@ -40,6 +41,7 @@
     udisks2
     feishin
     qbittorrent
+    p7zip
     gale
     protontricks
     obs-studio
