@@ -27,8 +27,8 @@
 
   #environment
   environment.variables = {
-    EDITOR = "hx";
-    VISUAL = "hx";
+    EDITOR = "nvim";
+    VISUAL = "nvim";
     TERMINAL = "ghostty";
     QT_QPA_PLATFORMTHEME = "qt6ct";
   };
@@ -65,7 +65,7 @@
     inputs.blender-cuda.packages.${pkgs.stdenv.hostPlatform.system}.blender-with-cuda-unstable
   ];
   nix.settings = {
-    substituters = ["https://adithyagenie.cachix.org"];
+    substituters = [ "https://aseipp-nix-cache.global.ssl.fastly.net" "https://adithyagenie.cachix.org" ];
     trusted-public-keys = ["adithyagenie.cachix.org-1:h6BSMboeVfxyrULWuRQqAyweo4AJRATekb88xotfQwc="];
     connect-timeout = 3;
     fallback = true;

@@ -29,6 +29,9 @@
         tabstop = 2;
         expandtab = true;
         showmode = false;
+        wrap = false;
+        sidescrolloff = 8;
+        virtualedit = "onemore";
 	    };
       additionalRuntimePaths = [
         ./../nvim
@@ -124,12 +127,13 @@
         { mode = "n"; key = "<leader>ff"; action = ":Telescope find_files<CR>"; desc = "Поиск файлов по имени"; }
         { mode = "n"; key = "<leader>fg"; action = ":Telescope live_grep<CR>"; desc = "Поиск текста внутри файлов"; }
         { mode = "n"; key = "<S-Right>"; action = "<cmd>bnext<CR>"; desc = "Следующий файл (вкладка)"; }
-{ mode = "n"; key = "<S-Left>";  action = "<cmd>bprev<CR>"; desc = "Предыдущий файл (вкладка)"; }
-{ mode = "n"; key = "<leader>bd"; action = "<cmd>bdelete<CR>"; desc = "Закрыть текущий файл (сохранив окно)"; }
+        { mode = "n"; key = "<S-Left>";  action = "<cmd>bprev<CR>"; desc = "Предыдущий файл (вкладка)"; }
+        { mode = "n"; key = "<leader>bd"; action = "<cmd>bdelete<CR>"; desc = "Закрыть текущий файл (сохранив окно)"; }
         { mode = "n"; key = "K"; action = ":lua vim.lsp.buf.hover()<CR>"; desc = "Показать документацию под курсором"; }
-{ mode = "n"; key = "gd"; action = ":lua vim.lsp.buf.definition()<CR>"; desc = "Прыгнуть к определению функции/переменной"; }
-{ mode = "n"; key = "[d"; action = ":lua vim.diagnostic.goto_prev()<CR>"; desc = "Предыдущая ошибка"; }
-{ mode = "n"; key = "]d"; action = ":lua vim.diagnostic.goto_next()<CR>"; desc = "Следующая ошибка"; }
+        { mode = "n"; key = "gd"; action = ":lua vim.lsp.buf.definition()<CR>"; desc = "Прыгнуть к определению функции/переменной"; }
+        { mode = "n"; key = "[d"; action = ":lua vim.diagnostic.goto_prev()<CR>"; desc = "Предыдущая ошибка"; }
+        { mode = "n"; key = "]d"; action = ":lua vim.diagnostic.goto_next()<CR>"; desc = "Следующая ошибка"; }
+        { mode = "n"; key = "<leader>d"; action = "<cmd>lua vim.diagnostic.open_float(nil, {border = 'rounded'})<CR>"; desc = "открыть инфо об ошибке";}
       ];
     };
   };
