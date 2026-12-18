@@ -22,50 +22,6 @@
     };
   };
 
-  #editor
-  programs.helix = {
-    enable = false;
-    languages = {
-      language-server.uwu_colors = {
-        command = "${pkgs.uwu-colors}/bin/uwu_colors";
-      };
-      language = [
-        {
-          name = "nix";
-          formatter.command = "alejandra";
-          language-servers = ["nixd" "uwu_colors"];
-          auto-format = true;
-        }
-        {
-          name = "c";
-          formatter.command = "clang-format";
-          language-servers = ["clangd"];
-          auto-format = true;
-        }
-        {
-          name = "rust";
-          formatter.command = "rustfmt";
-          language-servers = ["rust-analyzer"];
-          auto-format = true;
-        }
-      ];
-    };
-    settings = {
-      editor = {
-        line-number = "relative";
-        cursor-shape = {
-          insert = "bar";
-          normal = "block";
-          select = "underline";
-        };
-        lsp = {
-          display-messages = true;
-        };
-      };
-      theme = "noctalia";
-    };
-  };
-
   #shell
   programs.zsh = {
     enable = true;
@@ -77,6 +33,7 @@
       cat = "bat";
       cd = "z";
       ff = "fastfetch";
+      nvf = "nvim";
     };
     fastSyntaxHighlighting.enable = true;
     autosuggestion.enable = true;

@@ -3,7 +3,14 @@
   pkgs,
   inputs,
   ...
-}: {
+}: 
+let
+  durFile = pkgs.fetchurl{
+    url = "https://codeberg.org/fairyglade/ly-community/src/branch/main/animations/dur/blackhole-smooth-240x67.dur";
+    hash = "sha256-DC6oTjKbLAvq4WXR6EtdEvPLy4oq9AuXRbYLU7+V/A4=";
+  };
+in
+{
   imports = [
     inputs.omnisearch.nixosModules.default
   ];
@@ -45,6 +52,7 @@
     settings = {
       animation = "doom";
       animation_frame_delay = 50;
+      dur_file_path = "${durFile}";
     };
   };
 

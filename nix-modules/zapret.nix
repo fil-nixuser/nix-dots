@@ -2,7 +2,7 @@
 
 {
   services.zapret = {
-    enable = true;
+    enable = false;
     params = [
       "--filter-tcp=80 ˂HOSTLIST˃"
       "--dpi-desync=fake,fakedsplit"
@@ -152,6 +152,13 @@
         "ngfiles-proxy.b-cdn.net"
         "www.robtopgames.org"
         "boomlings.com"
+        "modrinth.com"
+        "api.modrinth.com"
+        "cdn.modrinth.com"
+        "modrinth.gg"
+        "docs.modrinth.com"
+        "staging-api.modrinth.com"
+        "support.modrinth.com"
       ];
   };
 }

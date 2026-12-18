@@ -60,12 +60,13 @@
     unzip
     xdg-desktop-portal-cosmic
     xdg-desktop-portal
+    aws-lc
     inputs.qml-niri.packages.${pkgs.stdenv.hostPlatform.system}.quickshell
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.blender-cuda.packages.${pkgs.stdenv.hostPlatform.system}.blender-with-cuda-unstable
   ];
   nix.settings = {
-    substituters = [ "https://aseipp-nix-cache.global.ssl.fastly.net" "https://adithyagenie.cachix.org" ];
+    substituters = [ "https://adithyagenie.cachix.org" ];
     trusted-public-keys = ["adithyagenie.cachix.org-1:h6BSMboeVfxyrULWuRQqAyweo4AJRATekb88xotfQwc="];
     connect-timeout = 3;
     fallback = true;
@@ -78,7 +79,9 @@
     corefonts
     vista-fonts
   ];
-
+  nixpkgs.config.permittedInsecurePackages = [
+    "olm-3.2.16"
+  ];
   #nix settings
   nixpkgs.config.allowUnfree = true;
   nix.settings.experimental-features = ["nix-command" "flakes"];

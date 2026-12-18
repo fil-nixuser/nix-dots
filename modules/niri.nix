@@ -195,11 +195,7 @@
           window-rule._children = [
             {
               draw-border-with-background = false;
-            }
-            {
               background-effect.blur = true;
-            }
-            {
               geometry-corner-radius = 12;
               clip-to-geometry = true;
             }
@@ -225,25 +221,4 @@
     };
   };
 }
-#
-#window-rule._children = [
-#	{ draw-border-with-background = false;}
-#	{ background-effect = {blur = true;};}
-#	{
-#		geometry-corner-radius = 12;
-#		clip-to-geometry = true;
-#	}
-#	];
-#];
-#
-#
-#
-#
-#
-#
-#
-#
-#
-#
-#
 
