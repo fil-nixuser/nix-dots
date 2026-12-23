@@ -35,7 +35,7 @@
       url = "github:NotAShelf/nvf";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-  blender-cuda.url = "github:adithyagenie/blender-cuda-nixos";
+    blender-cuda.url = "github:adithyagenie/blender-cuda-nixos";
   };
   outputs = {
     self,
