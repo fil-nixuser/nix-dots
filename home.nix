@@ -15,17 +15,6 @@
     name = "Posy_Cursor_Mono_Black";
     size = 24;
   };
-  xdg.mimeApps = {
-    enable = true;
-    defaultApplications = {
-      "image/jpeg" = [ "qimgv.desktop" ];
-      "image/png" = [ "qimgv.desktop" ];
-      "image/gif" = [ "qimgv.desktop" ];
-      "image/webp" = [ "qimgv.desktop" ];
-      "image/bmp" = [ "qimgv.desktop" ];
-      "image/svg+xml" = [ "qimgv.desktop" ];
-    };
-  };
   #imports
   imports = [
     ./modules/terminal.nix
@@ -54,12 +43,9 @@
     qbittorrent
     p7zip
     gale
-    pixelorama
     protontricks
     obs-studio
     nwg-look
-    opencode
-    tree-sitter
     qt6Packages.qt6ct
     whitesur-icon-theme
     kdePackages.qtstyleplugin-kvantum
@@ -89,7 +75,7 @@
     qt6.qtdeclarative
     #messanger
     mumble
-    nheko
+    element-desktop
     #wine
     winetricks
     wine
@@ -100,7 +86,5 @@
     fd
     btop
     dysk
-    #gaming
-    osu-lazer-bin
- ];
+  ];
 }

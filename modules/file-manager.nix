@@ -2,9 +2,6 @@
 
 {
   programs.yazi = {
-    extraPackages = with pkgs; [
-      exiftool
-    ];
 		enable = true;
 		enableZshIntegration = true;
 		theme = {
@@ -42,10 +39,6 @@ end, 500, Header.LEFT)
 					on = "M";
 					run = "plugin mount";
 				}
-        {
-          on = ["o" "w"];
-          run = "shell '$0 ' --interactive --confirm";
-        }
 			];
 		};
 	};

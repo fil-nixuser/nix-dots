@@ -9,7 +9,7 @@
   ];
 
   programs.nvf = {
-   enable = true;
+    enable = true;
     settings.vim = {
       viAlias = true;
       vimAlias = false;
@@ -51,22 +51,6 @@
         make_transparent('StatusLine')
         make_transparent('StatusLineNC')
       '';
-      luaConfigRC.diagnostic-hover = ''
-    vim.api.nvim_create_autocmd("CursorHold", {
-      buffer = bufnr,
-      callback = function()
-        local opts = {
-          focusable = false,
-          close_events = { "BufLeave", "CursorMoved", "InsertCharPre", "WinLeave" },
-          border = 'rounded', 
-          source = 'always',  
-          prefix = ' ',
-          scope = 'cursor',
-        }
-        vim.diagnostic.open_float(nil, opts)
-      end,
-    })
-  '';
       theme.enable = false;
       extraPlugins = {
 				base16-colorscheme = {
@@ -75,7 +59,7 @@
 		  };
       statusline.lualine = {
         enable = true;
-        integrations.breadcrumbs.nvim-navic.enable = true;
+        theme = "auto";
       };
       binds.whichKey.enable = true;
       telescope.enable = true;
@@ -83,7 +67,7 @@
         enable = true;
         setupOpts = {
           default_file_explorer = true;
-          columns = ["icon"];
+          colums = ["icon"];
         };
       };
       mini.files = {
@@ -98,21 +82,10 @@
           };
         };
       };
-      mini.animate = {
-        enable = true;
-      };
-      mini.icons = {
-        enable = true;
-      };
-      mini.surround = {
-        enable = true;
-      };
-      mini.ai = {
-        enable = true;
-      };
       tabline.nvimBufferline.enable = true;
       git.gitsigns.enable = true;
       ui.noice.enable = true;
+      ui.breadcrumbs.enable = true;
     	autocomplete.blink-cmp.enable = true;
       languages = {
         enableTreesitter = true;
@@ -121,39 +94,20 @@
 
         nix = {
 			    enable = true;
-          format.type = [ "alejandra" ];
 			    lsp = {
             enable = true;
             servers = ["nixd"];
-         };
+          };
 		    };
+        rust = {
+          enable = true;
+          lsp.enable = true;
+        };
         qml = {
           enable = true;
           lsp.enable = true;
         };
-        markdown = {
-          enable = true;
-          lsp.enable = true;
-          extensions.render-markdown-nvim.enable = true;
-        };
       };
-        lsp.servers.nixd = {
-    settings = {
-      nixd = {
-        nixpkgs = {
-          expr = ''import (builtins.getFlake "/home/fil/.nix-dots").inputs.nixpkgs { }'';
-        };
-        options = {
-          nixos = {
-            expr = ''(builtins.getFlake "/home/fil/.nix-dots").nixosConfigurations.nil.options'';
-          };
-          home_manager = {
-            expr = ''(builtins.getFlake "/home/fil/.nix-dots").nixosConfigurations.nil.options.home-manager.users.type.getSubOptions []'';
-          };
-        };
-      };
-    };
-  };
       formatter.conform-nvim = {
         presets = {
           alejandra.enable = true;

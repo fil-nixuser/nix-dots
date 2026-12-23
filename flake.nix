@@ -24,7 +24,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     omnisearch = {
-      url = "github:indium114/omnisearch-flake";
+      url = "github:fil-nixuser/omnisearch-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     prism-launcher = {
@@ -33,10 +33,6 @@
     };
     nvf = {
       url = "github:NotAShelf/nvf";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    inir = {
-      url = "github:snowarch/iNiR";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   blender-cuda.url = "github:adithyagenie/blender-cuda-nixos";
