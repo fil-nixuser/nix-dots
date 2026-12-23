@@ -35,6 +35,10 @@
       url = "github:NotAShelf/nvf";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    inir = {
+      url = "github:snowarch/iNiR";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   blender-cuda.url = "github:adithyagenie/blender-cuda-nixos";
   };
   outputs = {

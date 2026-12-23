@@ -20,6 +20,7 @@ in
     openFirewall = true;
     openInternalFirewall = true;
     port = 51821;
+    ui.enable = false;
   };
 
   systemd.services.netbird-wt0 = {

@@ -15,6 +15,7 @@
     ./nix-modules/security.nix
     ./nix-modules/me-as-a-nixos-user.nix
     ./nix-modules/system.nix
+    inputs.inir.nixosModules.default
   ];
   #moe
   networking.hostName = "nil";
@@ -30,7 +31,6 @@
     EDITOR = "nvim";
     VISUAL = "nvim";
     TERMINAL = "ghostty";
-    QT_QPA_PLATFORMTHEME = "qt6ct";
   };
   environment.pathsToLink = ["/share/applications" "/share/xdg-desktop-portal"];
 
@@ -71,6 +71,10 @@
     connect-timeout = 3;
     fallback = true;
     http2 = false;
+  };
+  programs.inir = {
+    enable = true;
+    users = [ "fil" ];
   };
 
   #font pkgs

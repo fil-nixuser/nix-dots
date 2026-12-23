@@ -4,10 +4,14 @@
     enable = true;
     enableZshIntegration = true;
     settings = {
-      theme = "noctalia";
+      theme = "ii-auto";
       background = "#000000";
       background-opacity = 0.0;
       font-size = 11;
+      font-thicken = true;
+      alpha-blending = "linear-corrected";
+      background-blur = true;
+      freetype-load-flags = "no-hinting";
       shell-integration-features = ["ssh-terminfo" "ssh-env"];
       confirm-close-surface = false;
       keybind = [

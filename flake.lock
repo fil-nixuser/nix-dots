@@ -112,6 +112,26 @@
         "type": "github"
       }
     },
+    "inir": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797471738,
+        "narHash": "sha256-uh3eW71wGvdqmPtYkeaoTtSRffGSKf4mtM5gdk76llI=",
+        "owner": "snowarch",
+        "repo": "iNiR",
+        "rev": "f8484cada07aa27f04a52da40af4cf1e45dd923a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "snowarch",
+        "repo": "iNiR",
+        "type": "github"
+      }
+    },
     "libnbtplusplus": {
       "flake": false,
       "locked": {
@@ -353,6 +373,7 @@
       "inputs": {
         "blender-cuda": "blender-cuda",
         "home-manager": "home-manager",
+        "inir": "inir",
         "nixpkgs": "nixpkgs_2",
         "nvf": "nvf",
         "omnisearch": "omnisearch",

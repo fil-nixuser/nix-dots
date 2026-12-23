@@ -88,7 +88,6 @@
       prefer-no-csd = {};
       hotkey-overlay.skip-at-startup = {};
       screenshot-path = "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png";
-      spawn-at-startup = ["noctalia"];
       layout = {
         focus-ring = {
           off = {};
@@ -100,7 +99,7 @@
           inactive-color = "#2e2e2e";
         };
         always-center-single-column = {};
-        gaps = 4;
+        gaps = 6;
       };
       cursor = {
         xcursor-theme = "Posy_Cursor_Mono_Black";
@@ -121,12 +120,12 @@
       };
 
       binds = {
-        "Mod+Return".spawn-sh = ["ghostty"];
+        "Mod+Return".spawn-sh = ["ghostty +new-window"];
         "Mod+q".close-window = {};
         "Mod+b".spawn = ["zen-beta"];
         "Mod+e".spawn-sh = ["ghostty -e yazi"];
-        "Mod+slash".spawn-sh = ["noctalia msg panel-toggle launcher"];
-        "Mod+period".spawn-sh = ["noctalia msg panel-toggle launcher"];
+        "Mod+slash".spawn-sh = ["inir overview toggle"];
+        "Mod+period".spawn-sh = ["inir overview toggle"];
 
         "Mod+Left".focus-column-left = {};
         "Mod+Right".focus-column-right = {};
@@ -158,22 +157,22 @@
         "Mod+d".maximize-window-to-edges = {};
         "Mod+v".toggle-window-floating = {};
 
-        "Print".spawn-sh = ["noctalia msg screenshot-fullscreen"];
-        "Mod+Ctrl+S".spawn-sh = ["noctalia msg screenshot-fullscreen"];
-        "Mod+Shift+s".spawn-sh = ["noctalia msg screenshot-region"];
-        "Alt+Escape".spawn-sh = ["noctalia msg screenshot-region"];
+        "Print".spawn-sh = ["inir region screen"];
+        "Mod+Ctrl+S".spawn-sh = ["inir region screen"];
+        "Mod+Shift+s".spawn-sh = ["inir region screenshot"];
+        "Alt+Escape".spawn-sh = ["inir region screenshot"];
 
-        "XF86AudioRaiseVolume".spawn-sh = ["wpctl set-volume @DEFAULT_AUDIO_SINK@ '0.05+'"];
-        "XF86AudioLowerVolume".spawn-sh = ["wpctl set-volume @DEFAULT_AUDIO_SINK@ '0.05-'"];
-        "XF86AudioMute".spawn-sh = ["wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"];
-        "XF86MonBrightnessDown".spawn-sh = ["brightnessctl --class=backlight set 10%-"];
-        "XF86MonBrightnessUp".spawn-sh = ["brightnessctl --class=backlight set +10%"];
+        "XF86AudioRaiseVolume".spawn-sh = ["inir audio volumeUp"];
+        "XF86AudioLowerVolume".spawn-sh = ["inir audio volumeDown"];
+        "XF86AudioMute".spawn-sh = ["inir audio mute"];
+        "XF86MonBrightnessDown".spawn-sh = ["inir brightness increment"];
+        "XF86MonBrightnessUp".spawn-sh = ["inir brightness decrement"];
         "XF86AudioPlay".spawn-sh = ["playerctl play-pause"];
         "XF86AudioNext".spawn-sh = ["playerctl next"];
         "XF86AudioPrev".spawn-sh = ["playerctl previous"];
-        "Mod+Shift+L".spawn-sh = ["noctalia msg panel-toggle session"];
-        "Mod+Shift+W".spawn-sh = ["noctalia msg panel-toggle wallpaper"];
-        "Mod+i".spawn-sh = ["noctalia msg settings-open"];
+        "Mod+Shift+L".spawn-sh = ["inir session toggle"];
+        "Mod+Shift+W".spawn-sh = ["inir wallpaper-selector toggle"];
+        "Mod+i".spawn-sh = ["inir settings"];
       };
 
       layer-rule._children = [
